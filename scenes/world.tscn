@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://nerhgr1miox5"]
+
+[ext_resource type="Script" uid="uid://c6m0t0n25ycek" path="res://scripts/grid.gd" id="1_nnsk1"]
+[ext_resource type="Script" uid="uid://8rhcvugfhnig" path="res://scripts/snake.gd" id="2_rwgxs"]
+
+[node name="World" type="Node2D" unique_id=1088331118]
+
+[node name="Grid" type="Node2D" parent="." unique_id=980619574]
+script = ExtResource("1_nnsk1")
+
+[node name="Snake" type="Node2D" parent="." unique_id=403104746]
+script = ExtResource("2_rwgxs")
